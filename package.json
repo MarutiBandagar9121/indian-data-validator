@@ -19,7 +19,8 @@
     "dev": "vite build --watch",
     "type-check": "tsc --noEmit",
     "pretest": "npm run build",
-    "test": "node --test"
+    "test": "node --test",
+    "prepublishOnly": "npm run build && npm test"
   },
   "repository": {
     "type": "git",

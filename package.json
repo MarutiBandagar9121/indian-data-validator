@@ -17,7 +17,9 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite build --watch",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "pretest": "npm run build",
+    "test": "node --test"
   },
   "repository": {
     "type": "git",

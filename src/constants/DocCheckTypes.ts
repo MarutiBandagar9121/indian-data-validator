@@ -4,4 +4,5 @@ export enum DocCheckTypes{
     GST = 'GST',
     PHONE = 'PHONE',
     EMAIL = 'EMAIL',
+    VOTER_ID = 'VOTER_ID',
 }
